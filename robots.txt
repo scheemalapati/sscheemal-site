@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sscheemal.com/sitemap.xml

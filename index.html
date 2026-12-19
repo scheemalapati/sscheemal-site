@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sai Cheemalapati — Photography &amp; Film</title>
+<meta name="description" content="Portraiture, product and tabletop, landscape and video by Sai Cheemalapati, Monroe Township, New Jersey. Available as a second shooter for events.">
+<link rel="canonical" href="https://sscheemal.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0c0b0a">
+<meta property="og:type" content="website"><meta property="og:title" content="Sai Cheemalapati — Photography &amp; Film"><meta property="og:description" content="Portraiture, product and tabletop, landscape and video from New Jersey.">
+<meta property="og:url" content="https://sscheemal.com/"><meta property="og:image" content="https://sscheemal.com/assets/hero.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0b0a;--s1:#141210;--s2:#1c1916;--ink:#f3efe6;--mute:#a69f92;--gold:#c9a96e;--line:rgba(243,239,230,.12);--serif:'Cormorant Garamond',Georgia,serif;--sans:Inter,system-ui,sans-serif;--pad:clamp(20px,5vw,72px);--nav:64px;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--nav);-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.7 var(--sans);overflow-x:clip;min-width:0}
+body.lock{overflow:hidden}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:#000;padding:8px 14px;z-index:99}.skip:focus{left:8px}
+/* nav */
+header{position:sticky;top:0;z-index:50;height:var(--nav);display:flex;align-items:center;justify-content:space-between;padding:0 var(--pad);background:rgba(12,11,10,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{font:500 1.35rem var(--serif);text-decoration:none;letter-spacing:.01em}
+nav ul{display:flex;gap:clamp(16px,2.4vw,36px);list-style:none;padding:0}
+nav a{font-size:.88rem;color:var(--mute);text-decoration:none;padding:8px 0;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+nav a:hover{color:var(--ink)}nav a[aria-current=true]{color:var(--ink);border-color:var(--gold)}
+.burger{display:none;background:none;border:0;color:var(--ink);width:44px;height:44px;cursor:pointer;margin-right:-10px}
+.burger span{display:block;width:22px;height:1px;background:currentColor;margin:6px auto;transition:transform .25s,opacity .2s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(3.5px) rotate(45deg)}.burger[aria-expanded=true] span:nth-child(2){transform:translateY(-3.5px) rotate(-45deg)}
+@media(max-width:760px){
+ .burger{display:block}
+ nav{position:fixed;inset:var(--nav) 0 0 0;background:var(--bg);padding:8vh var(--pad);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .25s,transform .25s,visibility .25s;overflow:auto}
+ nav.open{opacity:1;transform:none;visibility:visible}
+ nav ul{flex-direction:column;gap:0}
+ nav a{display:block;font:300 2.2rem/1 var(--serif);color:var(--ink);padding:20px 0;border-bottom:1px solid var(--line)}
+ nav a[aria-current=true]{color:var(--gold)}
+}
+/* hero */
+.hero{min-height:calc(100svh - var(--nav));display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,6vw,96px);align-items:end;padding:clamp(40px,8vh,96px) var(--pad) clamp(48px,9vh,110px)}
+h1{font:300 clamp(3.4rem,10.5vw,9.5rem)/.9 var(--serif);letter-spacing:-.02em}
+.hero p{max-width:34ch;margin-top:clamp(20px,4vh,40px);color:var(--mute);font-size:1.02rem}
+.hero .go{display:inline-block;margin-top:28px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:3px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;align-items:start}.hero .plate-wrap{order:-1;max-width:78%}}
+/* sections */
+section{padding:clamp(72px,13vh,150px) var(--pad) 0}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:clamp(32px,6vh,64px);border-top:1px solid var(--line);padding-top:24px}
+h2{font:300 clamp(2.4rem,6vw,4.6rem)/1 var(--serif);letter-spacing:-.01em}
+.head p{color:var(--mute);max-width:44ch;justify-self:end;font-size:.95rem}
+@media(max-width:760px){.head{grid-template-columns:1fr}.head p{justify-self:start}}
+/* galleries */
+.grid{column-gap:clamp(12px,1.8vw,28px);columns:3}
+@media(max-width:960px){.grid{columns:2}}@media(max-width:520px){.grid{columns:1}}
+figure{break-inside:avoid;margin-bottom:clamp(12px,1.8vw,28px)}
+.slot{position:relative;display:block;width:100%;padding:0;border:0;background:var(--s2);overflow:hidden;cursor:zoom-in;aspect-ratio:var(--r)}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:var(--fit,cover);z-index:1}
+.slot.contain{background:#fff}.slot.contain .plate{background:#fff;color:#444}
+.slot.missing img{display:none}
+.plate{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;padding:clamp(10px,1.6vw,18px);text-align:left;font-size:.74rem;line-height:1.45;color:var(--mute);background:repeating-linear-gradient(135deg,var(--s1) 0 14px,var(--s2) 14px 28px);border:1px solid var(--line)}
+.plate b{font:400 1.5rem/1 var(--serif);color:var(--ink);margin-bottom:6px}.contain .plate b{color:#111}
+.plate em{font-style:normal;color:var(--gold);margin-top:6px}.contain .plate em{color:#8a6a2a}
+.slot:hover img{filter:brightness(1.06)}
+.hero .slot{cursor:default}
+/* video */
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.8vw,28px)}
+@media(max-width:900px){.vids{grid-template-columns:1fr}}
+.v{aspect-ratio:16/9;position:relative;width:100%;border:0;padding:0;background:var(--s2);cursor:pointer;overflow:hidden;display:block}
+.v img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}
+.v i{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px;border:1px solid var(--ink);border-radius:50%;background:rgba(12,11,10,.55);transition:background .2s,border-color .2s}
+.v i::after{content:"";position:absolute;left:25px;top:20px;border:12px solid transparent;border-left:19px solid var(--ink);border-right:0}
+.v:hover i{background:var(--gold);border-color:var(--gold)}
+.v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vl{display:inline-block;margin-top:10px;font-size:.88rem;color:var(--mute);text-decoration:none;border-bottom:1px solid var(--line)}.vl:hover{color:var(--ink);border-color:var(--gold)}
+/* about, contact */
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,6vw,96px)}
+.about h3{font:300 clamp(1.8rem,3.4vw,2.8rem)/1.15 var(--serif)}
+.about p+p{margin-top:1.1em}.about p{color:var(--mute);max-width:60ch}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+.kit{margin-top:28px;padding:0;list-style:none;border-top:1px solid var(--line)}.kit li{padding:10px 0;border-bottom:1px solid var(--line);font-size:.92rem;color:var(--mute)}
+dl{display:grid;grid-template-columns:minmax(0,10rem) minmax(0,1fr);border-top:1px solid var(--line)}
+dt,dd{padding:18px 0;border-bottom:1px solid var(--line)}dt{color:var(--mute);font-size:.9rem}dd{font:300 clamp(1.3rem,2.6vw,2rem)/1.2 var(--serif);overflow-wrap:anywhere}
+dd .ph{color:var(--gold)}
+footer{margin-top:clamp(80px,14vh,160px);padding:28px var(--pad) 40px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:.84rem;color:var(--mute)}
+footer a{text-decoration:none;border-bottom:1px solid var(--line)}footer a:hover{color:var(--ink)}
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:100;background:rgba(8,7,6,.96);display:none;grid-template-rows:1fr auto;padding:clamp(12px,3vw,40px)}
+#lb.on{display:grid}
+#stage{display:grid;place-items:center;min-height:0;min-width:0}
+#stage .slot{cursor:default;width:auto;max-width:100%;max-height:100%;height:min(100%,calc((100vw - 2*clamp(12px,3vw,40px))/var(--rn)));aspect-ratio:var(--r)}
+.bar{display:flex;align-items:center;justify-content:space-between;padding-top:14px;font-size:.88rem;color:var(--mute)}
+.bar button{background:none;border:1px solid var(--line);color:var(--ink);min-width:44px;height:44px;cursor:pointer;font:inherit;padding:0 16px}.bar button:hover{border-color:var(--gold)}
+.bar div{display:flex;gap:8px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#portraiture">Skip to work</a>
+<header>
+ <a class="brand" href="#top">Sai Cheemalapati</a>
+ <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+ <nav id="nav" aria-label="Main"><ul>
+  <li><a href="#portraiture">Portraiture</a></li><li><a href="#product">Product</a></li><li><a href="#landscape">Landscape</a></li>
+  <li><a href="#video">Video</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li>
+ </ul></nav>
+</header>
+<main id="top">
+<div class="hero">
+ <div>
+  <h1>Sai<br>Cheemalapati</h1>
+  <p>Photographs and film from New Jersey: people, objects on a table, and open land. Available as a second shooter for events.</p>
+  <a class="go" href="#portraiture">See the work</a>
+ </div>
+ <div class="plate-wrap" id="heroSlot"></div>
+</div>
+
+<section id="portraiture"><div class="head"><h2>Portraiture</h2><p>Natural light and studio light, with attention to how people hold themselves between poses.</p></div><div class="grid" data-g="portrait"></div></section>
+<section id="product"><div class="head"><h2>Product &amp; tabletop</h2><p>Small objects lit carefully, from white-background catalog frames to styled tabletop scenes.</p></div><div class="grid" data-g="product"></div></section>
+<section id="landscape"><div class="head"><h2>Landscape</h2><p>Quiet places, mostly in and around New Jersey, photographed at the edges of the day.</p></div><div class="grid" data-g="landscape"></div></section>
+
+<section id="video"><div class="head"><h2>Video</h2><p>Cinematic edits cut in Final Cut Pro, with titles built in Apple Motion.</p></div>
+ <div class="vids" id="vids"></div></section>
+
+<section id="about"><div class="head"><h2>About</h2><p></p></div>
+ <div class="about">
+  <h3>A serious second pursuit, practiced with the same care as a day job.</h3>
+  <div>
+   <p>I photograph people, products and places, and I shoot events alongside lead photographers as a second shooter. My work is on a Canon full-frame camera, with studio lighting for product and portrait sessions.</p>
+   <p>I edit in Lightroom and Photoshop, and I cut video in Final Cut Pro with titles and motion in Apple Motion. I live in Monroe Township, New Jersey.</p>
+   <ul class="kit"><li>Canon full-frame cameras</li><li>Studio lighting</li><li>Adobe Lightroom and Photoshop</li><li>Final Cut Pro and Apple Motion</li></ul>
+  </div>
+ </div></section>
+
+<section id="contact"><div class="head"><h2>Contact</h2><p>For second-shooter dates and project inquiries, write directly.</p></div>
+ <dl>
+  <dt>Email</dt><dd><span class="ph">your-email@example.com</span></dd>
+  <dt>Instagram</dt><dd><span class="ph">@your-handle</span></dd>
+  <dt>Based in</dt><dd>Monroe Township, NJ</dd>
+ </dl></section>
+</main>
+<footer><span>© Sai Cheemalapati · Monroe Township, NJ</span><a href="https://www.istockphoto.com/portfolio/sscheemal?mediatype=photography" target="_blank" rel="noopener">Licensed work on iStock</a></footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><div id="stage"></div>
+ <div class="bar"><span id="ct"></span><div><button id="pv" aria-label="Previous">Prev</button><button id="nx" aria-label="Next">Next</button><button id="cl" aria-label="Close">Close</button></div></div></div>
+
+<script>
+const G={
+ portrait:{p:'portrait',r:'4:5 2:3 3:2 4:5 1:1 2:3 4:5 3:2 2:3 4:5 4:5 3:2 2:3 1:1 4:5 2:3 3:2 4:5 2:3 4:5'.split(' ')},
+ product:{p:'product',r:'1:1 4:5 3:2 1:1 4:5 3:2 3:2 1:1 4:5 1:1 3:2 4:5 1:1 3:2 4:5 1:1'.split(' '),contain:{7:'product-07-necklace-ecommerce'}},
+ landscape:{p:'landscape',r:'3:2 16:9 3:2 3:2 2:3 16:9 3:2 4:5 3:2 16:9 3:2 2:3 3:2 16:9 3:2'.split(' '),flag:[4,9,12]}
+};
+const pad=n=>String(n).padStart(2,'0');
+function slot(id,file,ratio,contain,flag){
+ const [w,h]=ratio.split(':'),b=document.createElement('button');
+ b.className='slot'+(contain?' contain':'');b.type='button';
+ b.style.cssText=`--r:${w}/${h};--rn:${w/h};--fit:${contain?'contain':'cover'}`;
+ b.dataset.id=id;b.setAttribute('aria-label','Open '+id);
+ b.innerHTML=`<div class="plate"><b>${id}</b>assets/${file}.jpg<br>${ratio} · object-fit: ${contain?'contain':'cover'}${flag?'<em>Review: house number visible</em>':''}</div><img src="assets/${file}.jpg" alt="" loading="lazy">`;
+ const im=b.querySelector('img');im.onerror=()=>b.classList.add('missing');
+ return b;
+}
+const sets={};
+document.querySelectorAll('[data-g]').forEach(el=>{
+ const c=G[el.dataset.g];sets[el.dataset.g]=[];
+ c.r.forEach((r,i)=>{
+  const n=i+1,file=(c.contain&&c.contain[n])||`${c.p}-${pad(n)}`,f=document.createElement('figure');
+  const s=slot(`${c.p}-${pad(n)}`,file,r,!!(c.contain&&c.contain[n]),c.flag&&c.flag.includes(n));
+  s.querySelector('img').alt=`${el.closest('section').querySelector('h2').textContent}, image ${n}`;
+  f.append(s);el.append(f);sets[el.dataset.g].push(s);
+ });
+});
+document.getElementById('heroSlot').append(slot('hero','hero','4:5',false,false));
+document.querySelector('#heroSlot .slot').disabled=true;
+/* video facades */
+['bBTi6U-W2DA','tmBaJtLxQHg','79Ns2GS2wlE'].forEach((id,i)=>{
+ const d=document.createElement('div');
+ d.innerHTML=`<button class="v" aria-label="Play video ${i+1}"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy"><i></i></button><a class="vl" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Watch on YouTube</a>`;
+ const v=d.firstChild;v.querySelector('img').onerror=e=>e.target.remove();
+ v.onclick=()=>{v.outerHTML=`<div class="v"><iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="Video ${i+1}" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe></div>`};
+ document.getElementById('vids').append(d);
+});
+/* nav */
+const bg=document.querySelector('.burger'),nav=document.getElementById('nav');
+const tog=o=>{bg.setAttribute('aria-expanded',o);nav.classList.toggle('open',o);document.body.classList.toggle('lock',o)};
+bg.onclick=()=>tog(bg.getAttribute('aria-expanded')!=='true');
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>tog(false)));
+const links=[...nav.querySelectorAll('a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('main section').forEach(s=>io.observe(s));
+/* lightbox */
+const lb=document.getElementById('lb'),st=document.getElementById('stage'),ct=document.getElementById('ct');
+let list=[],i=0,opener=null;
+function show(){const s=list[i],c=s.cloneNode(true);c.removeAttribute('aria-label');c.disabled=true;c.style.cursor='default';
+ st.replaceChildren(c);const im=c.querySelector('img');im.loading='eager';im.onerror=()=>c.classList.add('missing');
+ ct.textContent=`${i+1} / ${list.length}`}
+function open(k,n){list=sets[k];i=n;opener=document.activeElement;lb.classList.add('on');document.body.classList.add('lock');show();document.getElementById('cl').focus()}
+function close(){lb.classList.remove('on');document.body.classList.remove('lock');opener&&opener.focus()}
+const step=d=>{i=(i+d+list.length)%list.length;show()};
+Object.entries(sets).forEach(([k,a])=>a.forEach((s,n)=>s.onclick=()=>open(k,n)));
+document.getElementById('pv').onclick=()=>step(-1);document.getElementById('nx').onclick=()=>step(1);document.getElementById('cl').onclick=close;
+lb.addEventListener('click',e=>{if(e.target===lb||e.target===st)close()});
+addEventListener('keydown',e=>{
+ if(lb.classList.contains('on')){if(e.key==='Escape')close();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)}
+ else if(e.key==='Escape'&&nav.classList.contains('open'))tog(false);
+});
+</script>
+</body>
+</html>
